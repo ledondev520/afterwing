@@ -1,0 +1,17 @@
+.DS_Store
+.idea/
+node_modules/
+*.log
+.env*
+*.key
+*.pem
+*.db
+*.sqlite*
+*.jsonl
+*.zst
+*.parquet
+*.duckdb
+*.mp4
+*.webm
+.junie/*
+!.junie/guidelines.md

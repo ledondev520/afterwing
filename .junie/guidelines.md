@@ -1,0 +1,1 @@
+Afterwing is a local arcade game. Keep the coach deterministic, dependency free and in English. Use only pure browser ES modules with no identifiers from the player or network. Test with Node's built-in test runner. Files must stay inside this project.
